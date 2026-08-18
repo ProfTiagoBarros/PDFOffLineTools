@@ -1,0 +1,107 @@
+{
+  "entrada_frente": {
+    "paginas": 4
+  },
+  "entrada_verso": {
+    "paginas": 4
+  },
+  "entrada_misto": {
+    "paginas": 6
+  },
+  "entrada_grande": {
+    "paginas": 300
+  },
+  "merge_frente_verso": {
+    "paginas": 8,
+    "marcas": [
+      "d9c91678ddd25bf1",
+      "d5d69f4a9d88bcd6",
+      "5443cb96d76d08be",
+      "01832271c77d3411",
+      "a4ccb8c25954a740",
+      "6895f67a3394af1f",
+      "27a9458e16d12b51",
+      "042a0083e8a84775"
+    ]
+  },
+  "interleave_rev": {
+    "paginas": 8,
+    "marcas": [
+      "d9c91678ddd25bf1",
+      "042a0083e8a84775",
+      "d5d69f4a9d88bcd6",
+      "27a9458e16d12b51",
+      "5443cb96d76d08be",
+      "6895f67a3394af1f",
+      "01832271c77d3411",
+      "a4ccb8c25954a740"
+    ]
+  },
+  "interleave_dir": {
+    "paginas": 8,
+    "marcas": [
+      "d9c91678ddd25bf1",
+      "a4ccb8c25954a740",
+      "d5d69f4a9d88bcd6",
+      "6895f67a3394af1f",
+      "5443cb96d76d08be",
+      "27a9458e16d12b51",
+      "01832271c77d3411",
+      "042a0083e8a84775"
+    ]
+  },
+  "interleave_desigual": {
+    "paginas": 10,
+    "marcas": [
+      "d9c91678ddd25bf1",
+      "224bb606259d3970",
+      "d5d69f4a9d88bcd6",
+      "25f92a948cd646e7",
+      "5443cb96d76d08be",
+      "775a135f6edffd8a",
+      "01832271c77d3411",
+      "124997d38b567035",
+      "45511f413430c2dc",
+      "e0036448c718e8c4"
+    ]
+  },
+  "extrair_3120": {
+    "paginas": 4,
+    "marcas": [
+      "124997d38b567035",
+      "25f92a948cd646e7",
+      "775a135f6edffd8a",
+      "224bb606259d3970"
+    ]
+  },
+  "remover_pares": {
+    "paginas": 3,
+    "marcas": [
+      "224bb606259d3970",
+      "775a135f6edffd8a",
+      "45511f413430c2dc"
+    ]
+  },
+  "girar": {
+    "paginas": 4,
+    "marcas": [
+      "1f477a5829dba62e",
+      "d5d69f4a9d88bcd6",
+      "b824a0f6bcf79562",
+      "01832271c77d3411"
+    ]
+  },
+  "dividir_60k": {
+    "partes": 3,
+    "paginas_por_parte": [
+      117,
+      116,
+      67
+    ],
+    "bytes_por_parte": [
+      61357,
+      60930,
+      35288
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+data,categoria,tarefa,minutos_ate_verde,idas_e_voltas,linhas_aceitas,linhas_reescritas,observacao
+2026-08-18,produto,"pesquisa de fundacao + escopo + arquitetura",,,,,"decisoes de produto: escopo congelado, modelo de trial, canais. Nenhuma delas e codigo."
+2026-08-18,nucleo,"implementacao de referencia em Python (oraculo da v1)",,,,,"escrita e VERIFICADA no ambiente; forcou 3 decisoes de comportamento que ninguem tinha tomado"
+2026-08-18,toolchain-nativa,"spike Rust + pdfium + Android (escrito, nao executado)",,,,,"ambiente sem crates.io nem NDK; previsao registrada: e a categoria de maior atrito"

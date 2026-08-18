@@ -1,0 +1,11 @@
+[workspace]
+members = ["pdfkit_spike"]
+resolver = "2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+# NAO use panic = "abort" aqui: o limite FFI usa catch_unwind para
+# transformar panic em codigo de erro em vez de derrubar o app.

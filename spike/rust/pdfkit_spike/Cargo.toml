@@ -1,0 +1,28 @@
+[package]
+name = "pdfkit_spike"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Spike de viabilidade do pdfKit: pdfium + Rust + Flutter em Android arm64"
+
+[lib]
+name = "pdfkit_spike"
+# cdylib -> .so/.dll carregado pelo Dart via dart:ffi
+# rlib   -> permite `cargo test` no host
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Motor unico do spike: render E manipulacao de paginas.
+# Se este crate der conta do escopo congelado da v1, o qpdf sai do projeto
+# e junto com ele todo o custo de cross-compilar C++/CMake sob o NDK.
+pdfium-render = "0.8"
+
+[dependencies.lopdf]
+# Caminho alternativo, so para comparacao. Nao participa do spike principal.
+# Habilite com: cargo test --features lopdf-engine
+version = "0.36"
+optional = true
+
+[features]
+default = []
+lopdf-engine = ["dep:lopdf"]

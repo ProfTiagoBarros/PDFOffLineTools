@@ -1,0 +1,18 @@
+# Rust
+/rust/target/
+**/*.rs.bk
+
+# Saída do spike
+/target-spike-out/
+
+# Binários do pdfium (baixados por scripts/01-fetch-pdfium.ps1)
+/vendor/
+
+# App Flutter (gerado por scripts/03-criar-app.ps1)
+/app/
+
+# Ambiente
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

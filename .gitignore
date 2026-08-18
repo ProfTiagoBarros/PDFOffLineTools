@@ -1,0 +1,36 @@
+# Rust
+**/target/
+**/*.rs.bk
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/pubspec.lock.bak
+
+# App gerado por scripts/03-criar-app.ps1
+/spike/app/
+
+# Binários baixados por scripts/01-fetch-pdfium.ps1
+/spike/vendor/
+
+# Saída do spike
+/spike/target-spike-out/
+
+# Segredos — nunca versionar
+*.keystore
+*.jks
+key.properties
+*.pem
+*.p12
+.env
+.env.*
+
+# Ambiente
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
